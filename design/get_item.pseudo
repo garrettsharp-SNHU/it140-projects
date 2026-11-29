@@ -9,22 +9,31 @@
 
 START get_item
 
-    # TODO 1: Identify the information the get-item process needs.
-    # Consider the current room, item in that room, and player's inventory.
-
-    # TODO 2: Prompt for and receive the player's get-item command.
-
-    # TODO 3: Validate whether the requested item is available in the current
-    # room. Show the decision clearly.
-
-    # TODO 4: Describe what happens when the item request is valid.
-    # Include the inventory update and player output.
-
-    # TODO 5: Describe what happens when the item request is invalid.
-    # Include the output the player should receive.
-
-    # TODO 6: Show how the process returns to or continues the larger gameplay
-    # loop after the command is handled.
+WHILE Thor has not won or lost the game
+ 
+    DISPLAY current room
+ 
+    DISPLAY inventory
+ 
+    PROMPT player to enter a get-item command
+ 
+    INPUT item
+ 
+    IF item is in the current room THEN
+ 
+        ADD item to inventory
+ 
+        REMOVE item from the current room
+ 
+        DISPLAY item + " collected for Thor's quest."
+ 
+    ELSE
+ 
+        DISPLAY "That item is not in this realm."
+ 
+    ENDIF
+ 
+ENDWHILE
 
 END get_item
 
