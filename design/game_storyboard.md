@@ -7,25 +7,24 @@
 
 **Theme:**
 
-TODO: Name and briefly describe your game's theme.
+Thor's Quest for Mjolnir
 
 **Storyline:**
 
-TODO: In one short paragraph, explain the setting, the player's goal, the items
-the player must gather, and the threat created by the villain.
+The game takes place in the Nine Realms of Norse mythology. Thor discovers that his legendary hammer, Mjolnir, has been stolen by Loki and hidden somewhere in the realms. To recover it, Thor must travel through different locations, collecting magical items that will help him unlock the final chamber where Loki awaits. If Thor encounters Loki before collecting all the required items, he loses. If he gathers everything and then confronts Loki, he recovers Mjolnir and wins.
 
 ## Rooms
 
 Project One requires a minimum of eight rooms.
 
-1. TODO: Start room
-2. TODO: Room
-3. TODO: Room
-4. TODO: Room
-5. TODO: Room
-6. TODO: Room
-7. TODO: Room
-8. TODO: Villain room
+1. Asgard Hall (Start Room)
+2. Bifrost Bridge
+3. Odin's Library
+4. Freya's Garden
+5. Dwarf Forge
+6. Midgard Village
+7. Jotunheim Pass
+8. Loki's Lair (Villain Room)
 
 Add more rooms if your design needs them.
 
@@ -34,19 +33,19 @@ Add more rooms if your design needs them.
 With the minimum eight-room design, Project One requires at least six items.
 Every room except the start room and villain room must contain one item.
 
-1. TODO: Item
-2. TODO: Item
-3. TODO: Item
-4. TODO: Item
-5. TODO: Item
-6. TODO: Item
+1. Golden Horn
+2. Rune Stone
+3 Shield of Valhalla
+4. Magic Apples
+5. Enchanted Armor
+6. Frost Crystal
 
 If you add rooms beyond the minimum, add an item for every additional room
 except the start room and villain room.
 
 ## Villain
 
-TODO: Identify and briefly describe the villain.
+Loki is a clever and mischievous trickster god from Norse mythology. He has stolen Thor's hammer, Mjolnir, and hidden it away to create chaos throughout the Nine Realms. Using his magic, deception, and shape-shifting abilities, Loki tries to prevent Thor from recovering the powerful weapon. He waits in his lair as the final challenge that Thor must face to complete his quest.
 
 ## Storyboard and Map Check
 
